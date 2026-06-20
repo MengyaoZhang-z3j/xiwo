@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#173d28"/><stop offset=".65" stop-color="#2f7d4a"/><stop offset="1" stop-color="#6aa84f"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1030" cy="120" r="160" fill="#ffffff" opacity=".10"/>
+  <circle cx="110" cy="540" r="190" fill="#ffffff" opacity=".08"/>
+  <text x="86" y="145" fill="#fff8df" font-size="34" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="700">八年级地理 · 农业专题 · H5互动作业</text>
+  <text x="86" y="265" fill="#ffffff" font-size="70" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="900">燕子窠生态茶园</text>
+  <text x="86" y="350" fill="#ffffff" font-size="54" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="800">互动探究作业</text>
+  <text x="86" y="455" fill="#eef8ef" font-size="34" font-family="Microsoft YaHei, Arial, sans-serif">任务一 · 任务二 · 任务三 · 任务四 · 教师端看板</text>
+  <rect x="86" y="500" width="330" height="62" rx="31" fill="#e6a23c"/>
+  <text x="251" y="542" text-anchor="middle" fill="#173d28" font-size="30" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="900">点击进入课堂作业</text>
+</svg>
